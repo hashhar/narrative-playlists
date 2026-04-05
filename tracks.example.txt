@@ -1,0 +1,13 @@
+# One Spotify track URL or URI per line.
+# Lines starting with # are ignored.
+# Both URL and URI formats are supported:
+#
+#   https://open.spotify.com/track/57gIhFXdJ5M9JuNDcbpcEk
+#   spotify:track:57gIhFXdJ5M9JuNDcbpcEk
+#
+# The 1-based line number is each track's canonical index - it is referenced
+# in the Claude curation session to identify songs (e.g. "Song #12").
+# Do not reorder or remove lines once a curation session has started.
+
+https://open.spotify.com/track/57gIhFXdJ5M9JuNDcbpcEk
+https://open.spotify.com/track/3dxiWIBVJRlqh9xk144rf4
